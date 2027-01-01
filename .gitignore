@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+.DS_Store
+06_card_fraud/data/
+08_power_usage/data/
